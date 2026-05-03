@@ -1,0 +1,1 @@
+{"regression": {"r2": 0.6598, "mae": 16.94}, "classification": {"accuracy": 0.685}, "lstm": {"mae": 29.49}}
