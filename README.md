@@ -66,19 +66,6 @@ streamlit run app.py
 
 ---
 
-## 💬 Viva Talking Points
-
-**Q: Why Random Forest for regression?**
-A: Handles non-linearity well, no feature scaling needed, gives feature importance.
-
-**Q: Why XGBoost for classification?**
-A: Gradient boosting with regularization — handles class imbalance better than plain decision trees.
-
-**Q: Why KMeans AND DBSCAN?**
-A: KMeans is fast and interpretable (K=4 matches 4 locations). DBSCAN finds natural density-based hotspots without needing to specify K.
-
-**Q: Why LSTM for traffic?**
-A: Traffic is temporal — LSTM captures sequential dependencies (congestion builds over time). Real deployment would use proper date-stamped data.
 
 **Q: Why cyclic encoding for hour?**
 A: Hour 23 and Hour 0 are close in reality, but numerically 23 apart. sin/cos encoding fixes this.
